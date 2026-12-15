@@ -491,6 +491,63 @@
     .formatos ul { display: flex; flex-wrap: wrap; gap: .5rem; }
     .formatos li { font-size: .88rem; font-weight: 600; padding: .55rem 1rem; border-radius: 999px; background: var(--areia-2); color: var(--mata); }
 
+    /* ===================== VALORES ===================== */
+    .valores { background: var(--mata); color: var(--areia); }
+    .valores .titulo-secao { max-width: 13ch; }
+    .bloco-valores { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.4rem; margin: 0 0 1.4rem; }
+    .bloco-valores h3 { font-size: clamp(2rem, 3.6vw, 2.8rem); }
+    .bloco-valores h3 em { color: var(--ouro-claro); }
+    .bloco-valores p { margin: 0; font-size: .74rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(243, 234, 216, .7); }
+    .planos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-bottom: clamp(2.6rem, 5vw, 3.6rem); }
+    .plano { position: relative; display: flex; flex-direction: column; background: var(--papel); color: var(--tinta); border-radius: var(--raio-g); overflow: hidden; border: 2px solid transparent; }
+    .plano.destaque { border-color: var(--ouro); box-shadow: 0 26px 50px -28px rgba(0, 0, 0, .7); }
+    .plano h4 { margin: 0; padding: 1.1rem 1.5rem; background: #0c2016; color: var(--areia); font-size: .82rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; border-bottom: 2px solid var(--ouro); }
+    .plano.destaque h4 { background: var(--urucum); }
+    .plano .selo-plano { position: absolute; top: .7rem; right: .9rem; background: #e0442a; color: #fff; font-size: .62rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: .28rem .7rem; border-radius: 999px; }
+    .plano .corpo-plano { padding: 1.3rem 1.5rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+    .plano .para { color: var(--tinta-2); font-size: .9rem; line-height: 1.5; }
+    .checks { display: grid; gap: .55rem; align-content: start; margin-bottom: 1.4rem; flex: 1; }
+    .checks li { position: relative; padding-left: 1.8rem; font-size: .92rem; font-weight: 600; line-height: 1.4; }
+    .checks li::before { content: "✓"; position: absolute; left: 0; top: .05em; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--ouro); color: var(--mata); font-size: .7rem; font-weight: 800; display: grid; place-items: center; }
+    .preco { display: flex; align-items: baseline; justify-content: center; gap: .4rem; border: 2px solid var(--ouro); border-radius: 999px; padding: .55rem 1rem; font-family: var(--serifa); font-weight: 600; font-size: clamp(1.7rem, 2.6vw, 2.2rem); line-height: 1.1; color: var(--mata); white-space: nowrap; }
+    .preco small { font-family: var(--corpo); font-size: .8rem; font-weight: 700; color: var(--tinta-2); }
+
+    .combo-black { position: relative; display: grid; grid-template-columns: 1.6fr 1fr; gap: 2rem; align-items: center; background: #12110e; border: 1.5px solid rgba(224, 68, 42, .6); border-radius: var(--raio-g); padding: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: clamp(2.6rem, 5vw, 3.6rem); }
+    .combo-black .selo-oferta { position: absolute; top: -.85rem; right: 1.6rem; background: #e0442a; color: #fff; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding: .4rem .95rem; border-radius: 999px; transform: rotate(2deg); }
+    .combo-black .kicker { color: #ef6a4c; margin-bottom: .6rem; }
+    .combo-black .kicker::before { background: #e0442a; box-shadow: 0 0 0 4px rgba(224, 68, 42, .25); }
+    .combo-black h3 { font-size: clamp(2.2rem, 4vw, 3rem); margin-bottom: .5rem; }
+    .combo-black h3 .script { font-family: "Kaushan Script", var(--serifa); color: #e0442a; font-weight: 400; display: inline-block; transform: rotate(-4deg); margin-right: .15em; }
+    .combo-black .nome-combo { font-size: .86rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .5rem; }
+    .combo-black .para { color: rgba(243, 234, 216, .78); font-size: .92rem; }
+    .combo-black .checks { grid-template-columns: 1fr 1fr; gap: .7rem 1.4rem; margin: 0; }
+    .combo-black .checks li { color: var(--areia); }
+    .combo-preco { text-align: center; border-left: 1px dashed rgba(243, 234, 216, .2); padding-left: 2rem; }
+    .combo-preco .de { margin: 0; color: rgba(243, 234, 216, .75); font-size: .95rem; }
+    .combo-preco .de s { color: rgba(243, 234, 216, .55); }
+    .combo-preco .por { display: block; font-family: var(--serifa); font-weight: 600; font-size: clamp(3rem, 6vw, 4.6rem); line-height: 1.05; color: var(--ouro-claro); white-space: nowrap; }
+    .combo-preco .off { display: inline-block; background: #e0442a; color: #fff; font-size: .8rem; font-weight: 800; letter-spacing: .1em; padding: .35rem .95rem; border-radius: 999px; margin: .4rem 0 1.2rem; }
+    .combo-preco .btn { width: 100%; }
+
+    .avulsos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-bottom: 2rem; }
+    .avulso { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: var(--areia); color: var(--tinta); border-radius: var(--raio-g); padding: 1.3rem 1.4rem; }
+    .avulso h4 { font-family: var(--serifa); font-weight: 500; font-size: 1.5rem; line-height: 1.05; margin: 0 0 .35rem; }
+    .avulso p { margin: 0; font-size: .8rem; line-height: 1.4; color: var(--tinta-2); }
+    .avulso .preco { font-size: 1.45rem; padding: .35rem .9rem; flex: none; }
+
+    .condicoes { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem 1.2rem; }
+    .condicoes li { position: relative; padding: .7rem 1rem .7rem 2.8rem; border: 1px solid var(--linha-clara); border-radius: 999px; font-size: .85rem; font-weight: 600; line-height: 1.35; }
+    .condicoes li::before { content: "✓"; position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--ouro); color: var(--mata); font-size: .7rem; font-weight: 800; display: grid; place-items: center; }
+    @media (max-width: 899px) {
+      .planos, .avulsos { grid-template-columns: 1fr; }
+      .combo-black { grid-template-columns: 1fr; }
+      .combo-preco { border-left: 0; border-top: 1px dashed rgba(243, 234, 216, .2); padding: 1.6rem 0 0; }
+    }
+    @media (max-width: 599px) {
+      .combo-black .checks, .condicoes { grid-template-columns: 1fr; }
+      .condicoes li { border-radius: var(--raio); }
+    }
+
     /* ===================== NÚMEROS E DEPOIMENTOS ===================== */
     .numeros { background: var(--mata-2); }
     .metricas { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--linha-clara); margin-bottom: clamp(3.5rem, 7vw, 5rem); }
@@ -732,6 +789,7 @@
           <li><a href="#nichos">Nichos</a></li>
           <li><a href="#fotos">Fotos</a></li>
           <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#valores">Valores</a></li>
           <li><a href="#depoimentos">Depoimentos</a></li>
           <li><a class="btn btn-ouro" href="#contato">Fechar parceria</a></li>
         </ul>
@@ -946,6 +1004,117 @@
           <h3>Serviços &amp; <em>formatos</em></h3>
           <ul id="formatos"></ul>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6B. VALORES (tabela de valores da Black Friday 2026) ===================== -->
+    <section class="secao escuro valores" id="valores" aria-labelledby="titulo-valores">
+      <div class="wrap">
+        <div class="cabeca">
+          <div>
+            <p class="kicker revelar">Tabela de valores</p>
+            <h2 class="titulo-secao revelar" id="titulo-valores">Sua marca no meu <em>conteúdo</em></h2>
+          </div>
+          <p class="apoio revelar">Planos mensais para quem quer presença constante, o combo da Black Friday e serviços avulsos. Altamira, Pará · Amazônia.</p>
+        </div>
+
+        <div class="bloco-valores revelar">
+          <h3>Planos <em>mensais</em></h3>
+          <p>Presença constante para sua marca</p>
+        </div>
+        <div class="planos">
+          <article class="plano revelar">
+            <h4>Plano Essencial</h4>
+            <div class="corpo-plano">
+              <p class="para">Ideal para marcas que querem manter presença e gerar engajamento contínuo.</p>
+              <ul class="checks">
+                <li>1 vídeo/Reels por mês</li>
+                <li>4 Stories por semana</li>
+                <li>Roteiro, gravação e edição</li>
+                <li>1 visita à loja no mês (quando necessário)</li>
+              </ul>
+              <p class="preco">R$ 1.200,00 <small>/mês</small></p>
+            </div>
+          </article>
+          <article class="plano destaque revelar" style="--atraso:.06s">
+            <span class="selo-plano">Mais completo</span>
+            <h4>Plano Estratégico</h4>
+            <div class="corpo-plano">
+              <p class="para">Para marcas que querem crescer com conteúdo frequente e consistente.</p>
+              <ul class="checks">
+                <li>2 vídeos/Reels por mês</li>
+                <li>4 a 6 Stories por semana</li>
+                <li>Roteiro, gravação e edição</li>
+                <li>1 visita à loja no mês (quando necessário)</li>
+                <li>Planejamento de conteúdo</li>
+              </ul>
+              <p class="preco">R$ 1.800,00 <small>/mês</small></p>
+            </div>
+          </article>
+          <article class="plano revelar" style="--atraso:.12s">
+            <h4>Plano Premium</h4>
+            <div class="corpo-plano">
+              <p class="para">Para marcas que precisam de maior presença e mais volume de conteúdo.</p>
+              <ul class="checks">
+                <li>4 vídeos/Reels por mês</li>
+                <li>Stories diários (mínimo 4 por semana)</li>
+                <li>Roteiro, gravação e edição</li>
+                <li>1 a 2 visitas à loja no mês</li>
+                <li>Planejamento estratégico</li>
+              </ul>
+              <p class="preco">R$ 2.800,00 <small>/mês</small></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="combo-black revelar">
+          <span class="selo-oferta">Oferta especial</span>
+          <div>
+            <p class="kicker">Black Friday 2026</p>
+            <h3><span class="script">Black</span> Friday</h3>
+            <p class="nome-combo">Combo Black Presencial</p>
+            <p class="para">Para lojas e marcas que querem apresentar seus produtos, divulgar promoções e movimentar suas vendas.</p>
+            <ul class="checks">
+              <li>1 visita presencial à loja</li>
+              <li>1 vídeo/Reels criativo</li>
+              <li>4 Stories de divulgação</li>
+              <li>Roteiro, gravação e edição inclusos</li>
+              <li>Publicação no meu perfil</li>
+            </ul>
+          </div>
+          <div class="combo-preco">
+            <p class="de">De <s>R$ 750,00</s> por</p>
+            <strong class="por">R$ 650,00</strong>
+            <span class="off">R$ 100 OFF</span>
+            <a class="btn btn-black" href="https://wa.me/5593992282674?text=Oi%2C%20Juliana!%20Quero%20o%20Combo%20Black%20Presencial." target="_blank" rel="noopener">Quero o combo</a>
+          </div>
+        </div>
+
+        <div class="bloco-valores revelar">
+          <h3>Serviços <em>avulsos</em></h3>
+          <p>Escolha o que faz sentido para sua marca</p>
+        </div>
+        <div class="avulsos">
+          <div class="avulso revelar">
+            <div><h4>Vídeo avulso (Reels)</h4><p>Roteiro, gravação, edição e divulgação no perfil</p></div>
+            <p class="preco">R$ 300</p>
+          </div>
+          <div class="avulso revelar" style="--atraso:.06s">
+            <div><h4>Story avulso</h4><p>1 Story de divulgação, foto ou vídeo, com link e texto</p></div>
+            <p class="preco">R$ 100</p>
+          </div>
+          <div class="avulso revelar" style="--atraso:.12s">
+            <div><h4>Combo de 4 Stories</h4><p>4 Stories na mesma ação, em sequência estratégica</p></div>
+            <p class="preco">R$ 150</p>
+          </div>
+        </div>
+
+        <ul class="condicoes revelar">
+          <li>Valores válidos para campanhas de Black Friday 2026</li>
+          <li>Datas de gravação e publicação mediante disponibilidade</li>
+          <li>Uso em anúncios pagos é negociado à parte</li>
+          <li>Deslocamento fora da área urbana e despesas extras à parte</li>
+        </ul>
       </div>
     </section>
 
