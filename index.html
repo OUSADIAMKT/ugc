@@ -74,6 +74,13 @@ ul.l li{margin-bottom:6px}
 .card.dest{border:2px solid var(--amarelo)}
 .card.verde{background:rgba(35,178,111,.1);border-color:rgba(35,178,111,.45)}
 .card h3:first-child{margin-top:0}
+.precos{width:100%;border-collapse:collapse;margin:6px 0 14px;font-size:15px}
+.precos th{font-family:var(--fm);font-weight:500;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.precos td{padding:10px 0;border-bottom:1px solid var(--line);color:#d9d2e8;vertical-align:top}
+.precos tr:last-child td{border-bottom:0}
+.precos td:last-child,.precos th:last-child{text-align:right;white-space:nowrap;padding-left:14px}
+.precos td:last-child{font-family:var(--fh);font-weight:700;font-size:17px;color:var(--amarelo)}
+.precos tr.med td:first-child{color:var(--fg);font-weight:600}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .passos{counter-reset:p;list-style:none;margin:18px 0}
 .passos li{counter-increment:p;position:relative;padding:14px 16px 14px 58px;background:var(--ink);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
@@ -488,6 +495,30 @@ Me indique os 3 melhores nichos de UGC pra eu começar. Pra cada um, diga: por q
   <div class="grid2">
     <div class="card"><h3>Permuta</h3><p>A marca manda o produto e você entrega o vídeo. Boa pra criar portfólio e provar entrega. Combine <strong>por escrito</strong> o que será entregue.</p></div>
     <div class="card dest"><h3>Cachê</h3><p>A marca paga pelo vídeo. Cobre pelo que entrega: tempo, roteiro, edição e o uso do vídeo nos anúncios.</p></div>
+  </div>
+  <div class="card dest">
+    <div class="eyebrow">Referência de mercado · Brasil 2026</div>
+    <h3>Quanto se cobra por vídeo UGC</h3>
+    <p>Vídeo curto, de 15 a 60 segundos, só a produção (roteiro, gravação e edição).</p>
+    <table class="precos">
+      <thead><tr><th>Nível</th><th>Por vídeo</th></tr></thead>
+      <tbody>
+        <tr><td>Iniciante sem portfólio</td><td>R$ 100 – 150</td></tr>
+        <tr><td>Iniciante com portfólio</td><td>R$ 150 – 250</td></tr>
+        <tr class="med"><td>Mediana do mercado (metade cobra entre R$ 100 e 250)</td><td>R$ 150</td></tr>
+        <tr><td>Intermediária</td><td>R$ 250 – 600</td></tr>
+        <tr><td>Pacote de 3 vídeos</td><td>R$ 700 – 1.200</td></tr>
+        <tr><td>Pacote de 5 vídeos</td><td>R$ 1.100 – 2.000</td></tr>
+      </tbody>
+    </table>
+    <h3>Some ao valor do vídeo</h3>
+    <ul class="l">
+      <li><strong>Uso em anúncio</strong> (Meta Ads, Google Ads): +30% a 100%, conforme o prazo (em geral 3 a 6 meses). Uso para sempre pode dobrar o valor.</li>
+      <li><strong>Entrega com urgência:</strong> +25% a 50%.</li>
+      <li><strong>Ajustes além do combinado</strong> (o normal é incluir 1 ou 2): cobrados à parte.</li>
+    </ul>
+    <p>Piso: não cobre menos de <strong>R$ 150 por vídeo</strong>. Passe o preço da produção e o uso em anúncio separados, assim a marca não leva vídeo de anúncio pelo preço de orgânico.</p>
+    <p class="aviso">Não existe tabela oficial. Base: pesquisa Veeras com 428 creators brasileiros (2026), Empreender, Click Viral e Airfluencers. Confirme com creators do seu nicho.</p>
   </div>
   <h3>O que combinar antes de gravar</h3>
   <ul class="l">
